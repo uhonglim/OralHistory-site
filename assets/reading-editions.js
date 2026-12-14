@@ -4,10 +4,106 @@ const readingEditions = {
     "slug": "wang-grandfather",
     "story": {
       "title": "The Old Mercedes",
+      "summary": "RONGXUAN WANG’s grandfather recalls leaving a village in Jinjiang with his wife to build a clothing business, and the years of driving that held a divided family together.",
       "paragraphs": [
-        "The old Mercedes is still in the family. For years, RONGXUAN WANG’s grandparents drove it from Xiamen to their factory in Jinjiang each morning and returned at night. Leaving five minutes earlier could mean avoiding the traffic.",
-        "Their journey began with a garment workshop in their home village. His grandmother sewed; his grandfather bought fabric and ran the business. He wanted brighter summer clothes. They moved to Anhai for better roads and trade, then bought a flat in Xiamen so their children could study there. At first, work kept the parents in Jinjiang while the children lived away from them.",
-        "Looking back, his grandfather sees the moves as gains. Yet he does not believe every young person must leave home. He hopes the family will support their choices, care for one another and value health. The car remains a witness to the years they spent travelling between work and family."
+        "He and his wife grew up in the countryside, where families hoped for little more than a house and a bicycle and lived at the mercy of the weather. Both had been ambitious since childhood. When reform and opening up allowed private workshops, they began making clothes: she sewed, and he bought the fabric and ran the business. Tired of burgundy, black and brown, he asked state-owned factories to weave thinner cloth in red, pink, green and yellow for summer. Others smuggled goods; he refused, saying life was too valuable to risk.",
+        "The family moved step by step: from the isolated village to Anhai, where roads and trade were better, then to Xiamen, which already seemed a big city, so the children could attend better schools. He once hoped to take the business to Shanghai, but there were only the two of them. The hardest part, he says, was that the family could not be together. His son went to high school in Xiamen on his own while his parents stayed at the factory in Jinjiang. They did not even know whether he had eaten.",
+        "When the family finally lived together in Xiamen, the couple drove to Jinjiang every morning and home every night, for years. Leaving five minutes early could mean missing the traffic. The old Mercedes covered hundreds of thousands of kilometres, and they have kept it as a witness to those years.",
+        "What kept them going was the hope that the children would study well and that the family would one day be together. He counts every move as a gain, yet he does not think every young person must leave home. For him, home is the family being together, people who understand one another. His advice is to put health first, to learn contentment rather than wait for every wish to be met, and to be happy whether the sun shines or it rains."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": "s1",
+            "t": "00:23"
+          },
+          {
+            "session_id": "s1",
+            "t": "01:03"
+          },
+          {
+            "session_id": "s1",
+            "t": "02:23"
+          },
+          {
+            "session_id": "s1",
+            "t": "04:12"
+          },
+          {
+            "session_id": "s1",
+            "t": "05:18"
+          }
+        ],
+        [
+          {
+            "session_id": "s1",
+            "t": "07:28"
+          },
+          {
+            "session_id": "s1",
+            "t": "09:36"
+          },
+          {
+            "session_id": "s1",
+            "t": "10:28"
+          },
+          {
+            "session_id": "s1",
+            "t": "13:11"
+          },
+          {
+            "session_id": "s1",
+            "t": "13:34"
+          },
+          {
+            "session_id": "s2",
+            "t": "00:30"
+          }
+        ],
+        [
+          {
+            "session_id": "s2",
+            "t": "02:50"
+          },
+          {
+            "session_id": "s2",
+            "t": "03:12"
+          },
+          {
+            "session_id": "s2",
+            "t": "03:37"
+          }
+        ],
+        [
+          {
+            "session_id": "s2",
+            "t": "01:50"
+          },
+          {
+            "session_id": "s3",
+            "t": "00:57"
+          },
+          {
+            "session_id": "s3",
+            "t": "02:15"
+          },
+          {
+            "session_id": "s3",
+            "t": "05:16"
+          },
+          {
+            "session_id": "s3",
+            "t": "07:00"
+          },
+          {
+            "session_id": "s3",
+            "t": "09:30"
+          }
+        ]
+      ],
+      "themes": [
+        "better-life",
+        "apart"
       ],
       "quotes": [
         {
@@ -875,10 +971,78 @@ const readingEditions = {
     "slug": "yufeng-great-uncle",
     "story": {
       "title": "An English Bible",
+      "summary": "YUFENG LIN’s great-uncle describes how education took him from rural Jinjiang to Xiamen, and the habits of honesty, measure and openness he has tried to pass on to his child.",
       "paragraphs": [
-        "YUFENG LIN’s great-uncle grew up in rural Jinjiang, where education offered a path into the city. He came to Xiamen through study and later built a family there. His child loved the piano, began learning in an environment shaped by Gulangyu’s musical life, and eventually continued that journey in Beijing.",
-        "For him, helping the next generation means more than encouraging achievement. Early work as a carpenter taught him careful measurement and respect for rules. His father’s advice about harmony between brothers shaped how he understood family.",
-        "When his child entered an affiliated secondary school, he bought an English Bible. He suggested reading it as literature and learning a verse each day: a way to practise English and encounter another culture. He hopes younger people will see beyond their own experience, respect unfamiliar customs, keep learning, and develop achievements of their own. His advice is to demand less and offer more."
+        "Born in the early 1960s in Jinjiang, Quanzhou, he grew up in a farming region with little land and little industry. Passing the university entrance examination was the way out of the countryside, and that is how he came to Xiamen. He sums up the journey with a Hokkien saying, “People strive to move upward,” and notes that about as many Fujian people live overseas as at home. Reaching Xiamen, he says, felt almost like a miracle.",
+        "In Xiamen he married and started a family. His child loved the piano from an early age, growing up near Gulangyu, the “Piano Island”, and has now lived in Beijing for more than twenty years. He still introduces himself as a country person from Jinjiang. On his first trip to Beijing, he felt how far Fujian was from the country’s political and cultural centre.",
+        "As a young carpenter he learned measurement and respect for rules, and he brought the same step-by-step discipline to his child’s studies. To teach honesty, he told the story of a president abroad who stepped down after a falsified thesis came to light. His own father, who had little schooling, told his quarrelling sons that if brothers are not at peace, making friends is of no benefit; only later did they learn the words came from Lin Zexu’s family precepts. When his child entered secondary school, he bought an English Bible and suggested learning one verse a day, as English and as literature. Before his child went abroad, he advised learning the local laws and customs first.",
+        "He does not want to hand down a list of instructions. He calls his own advice “talking nonsense”, then tells a story about visitors whose words were dismissed because no one understood their language. If you cannot understand someone, he says, learn their language instead of rejecting them. Ask less of others, and offer more."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:49.050"
+          },
+          {
+            "session_id": 1,
+            "t": "00:03:53.700"
+          },
+          {
+            "session_id": 1,
+            "t": "00:13:10.700"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:02:00.425"
+          },
+          {
+            "session_id": 1,
+            "t": "00:02:55.550"
+          },
+          {
+            "session_id": 1,
+            "t": "00:08:20.075"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:14:04.075"
+          },
+          {
+            "session_id": 1,
+            "t": "00:06:12.825"
+          },
+          {
+            "session_id": 1,
+            "t": "00:10:56.200"
+          },
+          {
+            "session_id": 1,
+            "t": "00:17:31.000"
+          },
+          {
+            "session_id": 1,
+            "t": "00:07:31.550"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:20:17.500"
+          },
+          {
+            "session_id": 1,
+            "t": "00:21:34.900"
+          }
+        ]
+      ],
+      "themes": [
+        "better-life",
+        "values"
       ],
       "quotes": [
         {
@@ -1421,10 +1585,78 @@ const readingEditions = {
     "slug": "leanna-grandparent",
     "story": {
       "title": "A Teacup",
+      "summary": "LEANNA’s grandparent looks back on a modest childhood in Macau, a career as a teacher and decades of change, and on the small habits that keep a family close.",
       "paragraphs": [
-        "After eight or ten days away, Leanna’s grandparent begins to long for Macau. Decades of life there have made the city home. Childhood was modest, with a hardworking mother, several siblings and a father whose work as a policeman supported the family’s schooling. Education eventually led to a career as a teacher; the siblings also found work.",
-        "The city has changed. Work and living standards have improved, yet the grandparent remembers more warmth between people in earlier, poorer years. Learning has remained a source of pleasure, with opportunities to study Chinese, Portuguese and English and use them in everyday life.",
-        "Family time still matters. When schedules allow, relatives meet every week or two for a meal or tea. A teacup stands for these ordinary gatherings. Asked what younger generations should learn, the grandparent returns to practical advice: stay grounded, keep making an effort, and do what lies within your abilities."
+        "The family had lived in mainland China before settling in Macau, although the interview leaves the timing unclear, and the grandparent also describes being born and raised in Macau. The grandparent remembers a city of little more than 100,000 people, where work was hard to find, before the casinos opened and lives changed. The family was poor at first. A father who was a police officer paid for the children’s schooling, a mother worked hard, and that education led to a career in teaching.",
+        "Asked to choose between then and now, the grandparent picks today, because living standards are higher, but says there was more warmth between people in the poorer years. Learning never stopped: Portuguese, Chinese and English, enough to manage in daily life, and the thing that brings the most happiness.",
+        "Disagreements with older relatives were settled by talking and gentle reassurance, never by arguing. To younger ones, the grandparent passes on what not to do, such as smoking, swearing and gambling, and is glad to see fewer young people smoke. Macau is a tourist city, and the grandparent hopes people will greet visitors cheerfully and help them.",
+        "After eight or ten days away, the grandparent wants to come home. Macau is home, and there is pride in it, as long as you do not gamble and live a good life. When schedules allow, relatives still meet every week or two for a meal or tea, and the teacup stands for those gatherings. The lesson for younger people is to keep their feet on the ground, not to settle into comfort, and to do whatever lies within their abilities."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:00.000"
+          },
+          {
+            "session_id": 1,
+            "t": "00:00:29.975"
+          },
+          {
+            "session_id": 1,
+            "t": "00:01:17.375"
+          },
+          {
+            "session_id": 1,
+            "t": "00:04:42.825"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:08:54.150"
+          },
+          {
+            "session_id": 1,
+            "t": "00:09:42.550"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:06:48.575"
+          },
+          {
+            "session_id": 1,
+            "t": "00:07:16.250"
+          },
+          {
+            "session_id": 1,
+            "t": "00:03:23.975"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:04:42.825"
+          },
+          {
+            "session_id": 1,
+            "t": "00:05:33.300"
+          },
+          {
+            "session_id": 1,
+            "t": "00:10:28.600"
+          },
+          {
+            "session_id": 1,
+            "t": "00:10:49.850"
+          }
+        ]
+      ],
+      "themes": [
+        "food",
+        "values"
       ],
       "quotes": [
         {
@@ -1792,10 +2024,87 @@ const readingEditions = {
     "slug": "yuhan-grandmother",
     "story": {
       "title": "Letters from Mianyang",
+      "summary": "YUHAN LI’s grandmother left Xiaogan, Hubei, at sixteen for a factory job in Sichuan, and over sixty years turned a strange city into home.",
       "paragraphs": [
-        "At sixteen, YUHAN LI’s grandmother left Xiaogan, Hubei, for a factory job in Mianyang, Sichuan. Schools had closed during the Cultural Revolution, and a military industrial enterprise was recruiting. Travelling with other young recruits by bus and train, she crossed the Qinling mountains and began earning her own living there.",
-        "Her parents and siblings stayed behind. Letters, visits and money sent home kept them connected. In Sichuan, damp winters, unfamiliar speech and spicy food took time to accept. After work, she found comfort in cooking Hubei dishes and speaking her hometown dialect with people who had made the journey too.",
-        "Over the decades, Mianyang became home. She learned the local dialect through daily conversations at work and in the dormitory, raised a family and built friendships. She remembers Xiaogan fondly, but plans to stay in Mianyang. For younger generations, she wants education and freedom to choose where their lives lead."
+        "Classes had stopped during the Cultural Revolution when recruiters from a military industrial enterprise in Mianyang came to her area. At sixteen, having rarely travelled, she set off with other young recruits by bus and train across the Qinling mountains, to work thousands of li from home. Her parents were glad. The job meant she could support herself, and by spending less she could send money home.",
+        "The first years were hard. Sichuan winters were cold and sunless, there was no heating, and the quilts always felt damp. The food was spicier and more numbing than her stomach could take, work was tiring, and she did not understand everything people said. What helped, she says, was familiar food and familiar company. After months of canteen meals, the workers from Hubei cooked their own dishes and gathered after work to speak their dialect. She still remembers shizitou, meatballs rolled in glutinous rice, homemade rice wine, and the tiger-head shoes parents made for babies.",
+        "Letters kept her close to her parents and siblings. Later she went home on leave each year, and her younger brother and sister came to visit her in Mianyang. She learned the local dialect by working eight hours a day beside local workers and living with them in the dormitory, asking again whenever she did not understand.",
+        "After sixty years, she says she is from Mianyang. Her grandchildren speak Sichuan dialect rather than hers, and she does not insist. She wants them to study well and go wherever school takes them. Asked whether she would make the same choice again, she says yes: it was a chance to work and live independently."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:00.000"
+          },
+          {
+            "session_id": 1,
+            "t": "00:00:54.850"
+          },
+          {
+            "session_id": 1,
+            "t": "00:02:57.775"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:06:46.775"
+          },
+          {
+            "session_id": 1,
+            "t": "00:08:00.125"
+          },
+          {
+            "session_id": 1,
+            "t": "00:12:42.225"
+          },
+          {
+            "session_id": 1,
+            "t": "00:13:45.250"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:04:44.300"
+          },
+          {
+            "session_id": 1,
+            "t": "00:02:05.250"
+          },
+          {
+            "session_id": 1,
+            "t": "00:02:57.775"
+          },
+          {
+            "session_id": 1,
+            "t": "00:17:43.625"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:10:58.625"
+          },
+          {
+            "session_id": 1,
+            "t": "00:09:09.250"
+          },
+          {
+            "session_id": 1,
+            "t": "00:10:01.125"
+          },
+          {
+            "session_id": 1,
+            "t": "00:18:50.425"
+          }
+        ]
+      ],
+      "themes": [
+        "better-life",
+        "food",
+        "two-homes"
       ],
       "quotes": [
         {
@@ -2242,10 +2551,79 @@ const readingEditions = {
     "slug": "yuhan-aunt-mandarin",
     "story": {
       "title": "Pine Needles at New Year",
+      "summary": "One of YUHAN LI’s aunts left Chuxiong, Yunnan, for work in Shenzhen, and describes how a home of her own and regular phone calls kept her rooted in two places.",
       "paragraphs": [
-        "YUHAN LI’s aunt grew up in Chuxiong, Yunnan, and moved to Shenzhen to find work. Arriving meant renting a place, adapting to a different climate and building new relationships. She missed her parents and relatives, but welcomed the new environment, work and challenges. Buying a home later helped her belong.",
-        "She still introduces herself as someone from Chuxiong. Her children, raised elsewhere, may answer differently. She remembers Lunar New Year visits and meals with pine needles spread across the floor. She hopes younger relatives will value family, respect their elders and enjoy Yunnan food, even as dialects and customs change.",
-        "Distance has not erased affection. Telephone calls and visits keep relatives close. She sees migration as opening opportunities for herself and her children, and supports their choice to live wherever their dreams lead. In later life, she would like short stays back home, enjoying its pleasant summers and familiar company."
+        "She arrived in Shenzhen knowing no one, rented a place and started a new job. She missed her parents and relatives, but she also looked forward to everything being new: a new environment, new work and new challenges. The climate was the hardest change, followed by building a whole new set of relationships. She picked up some of the local language from television and everyday conversation.",
+        "Relatives back home saw the move as proof of ability: she had gone from a small place to a big city and changed her circumstances. Before WeChat and video calls, she kept in touch by telephone and by going home on holiday. Distance, she says, did not cool family affection, as long as you keep in regular contact. Buying a home gave her the strongest sense of belonging, followed by friends who shared her interests.",
+        "Differences remain. Her parents’ generation values thrift; hers spends more on quality of life, and luxury goods can look wasteful to them. She always says she is from Chuxiong, while her children, who did not grow up in Yunnan, identify with the city where they were raised. She remembers Lunar New Year at home, visiting relatives and eating with pine needles spread across the floor, a custom that has almost disappeared.",
+        "She sees the loss of the dialect as inevitable. What she hopes will continue is respect and care for elders, politeness to others and a taste for Yunnan food. She wants the younger generation to remember that their parents reached their dreams through their own effort, and to go wherever their own dreams lead. In later life she would like to return for Chuxiong’s pleasant summers."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:00.000"
+          },
+          {
+            "session_id": 1,
+            "t": "00:00:49.975"
+          },
+          {
+            "session_id": 1,
+            "t": "00:09:34.225"
+          },
+          {
+            "session_id": 1,
+            "t": "00:11:58.600"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:01:40.125"
+          },
+          {
+            "session_id": 1,
+            "t": "00:13:04.100"
+          },
+          {
+            "session_id": 1,
+            "t": "00:13:55.350"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:03:48.025"
+          },
+          {
+            "session_id": 1,
+            "t": "00:07:38.450"
+          },
+          {
+            "session_id": 1,
+            "t": "00:08:49.900"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:06:20.725"
+          },
+          {
+            "session_id": 1,
+            "t": "00:05:08.125"
+          },
+          {
+            "session_id": 1,
+            "t": "00:10:22.725"
+          }
+        ]
+      ],
+      "themes": [
+        "better-life",
+        "two-homes",
+        "food"
       ],
       "quotes": [
         {
@@ -2595,10 +2973,83 @@ const readingEditions = {
     "slug": "yuhan-uncle",
     "story": {
       "title": "The Train to Mianyang",
+      "summary": "YUHAN LI’s uncle was raised by his grandparents in Xiaogan, Hubei, and at about ten joined parents he barely knew in Mianyang, a separation that shaped how he raised his own children.",
       "paragraphs": [
-        "At about ten, YUHAN LI’s uncle left his grandparents in Xiaogan, Hubei, to join his parents in Mianyang, Sichuan. They worked at a military factory and could now provide housing and schooling. He remembers the train crossing the Qinling mountains, then meeting parents who felt like strangers at the station.",
-        "The factory compound was larger and livelier than he expected. Yet without his grandmother, he felt lonely and cried at night. Affection for his parents grew slowly. School, military service, work and family life connected him to Mianyang, while familiar Hubei voices and food continued to bring his childhood back.",
-        "Now retired, he calls Mianyang home and Xiaogan his roots. He plans to stay near his spouse, friends and services, returning to Xiaogan for visits. His childhood separation shaped how he raised his own children: keeping them close, while supporting their journeys elsewhere. Home, he says, means companionship and belonging."
+        "In the 1960s his parents were recruited to Sichuan for the Third Front construction campaign and worked at a military factory in Mianyang. Without settled housing or household registration, they sent him back to Hubei, where his grandparents raised him. Around 1973 or 1974, once the factory had given his parents a flat and there was a school nearby, they brought him over. He travelled for several days through the tunnels of the Qinling mountains, his ears ringing. At the station, two strangers came to collect him. He could not bring himself to call them Mum and Dad, and hid behind the person he had travelled with.",
+        "He had pictured Mianyang from his parents’ letters: tall chimneys, films and white rice. The factory compound was bigger and livelier than he had imagined, full of people from all over the country. He had not expected to feel so lonely. His grandmother, whom he still sees standing at the door as he left, was not there, and he cried secretly at night. It took years for politeness with his parents to turn into closeness.",
+        "School, three years in the army, and work at the industry and commerce bureau tied him to Mianyang. Leaving home at ten, he says, made him independent and attentive to other people, and his ability to get along with anyone began on that train. A Hubei accent, his grandmother’s cooking, lotus root soup or rice wine can still take him straight back to childhood.",
+        "Now retired, he calls himself a Mianyang person whose roots are in Xiaogan. His children work outside the province, and he supports them going as far as they like, as long as they remember where they came from. Because of his own childhood, he kept them beside him; he did not want them to feel like guests in their parents’ home. Family, he has concluded, are the people who raise you day after day, and home is a place where someone is waiting."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:00.000"
+          },
+          {
+            "session_id": 1,
+            "t": "00:02:21.425"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:19:20.600"
+          },
+          {
+            "session_id": 1,
+            "t": "00:20:38.050"
+          },
+          {
+            "session_id": 1,
+            "t": "00:03:11.775"
+          },
+          {
+            "session_id": 1,
+            "t": "00:06:24.175"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:05:18.625"
+          },
+          {
+            "session_id": 1,
+            "t": "00:16:12.600"
+          },
+          {
+            "session_id": 1,
+            "t": "00:13:38.500"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:11:57.925"
+          },
+          {
+            "session_id": 1,
+            "t": "00:10:43.750"
+          },
+          {
+            "session_id": 1,
+            "t": "00:08:01.775"
+          },
+          {
+            "session_id": 1,
+            "t": "00:21:27.325"
+          },
+          {
+            "session_id": 1,
+            "t": "00:23:03.300"
+          }
+        ]
+      ],
+      "themes": [
+        "apart",
+        "two-homes",
+        "values"
       ],
       "quotes": [
         {
@@ -3092,10 +3543,82 @@ const readingEditions = {
     "slug": "yuhan-younger-aunt",
     "story": {
       "title": "Flower Buns at New Year",
+      "summary": "YUHAN LI’s younger aunt moved from Nanyang, Shandong, to Mianyang at about five, and has kept her grandmother’s Shandong cooking alive through nearly fifty years in Sichuan.",
       "paragraphs": [
-        "YUHAN LI’s younger aunt moved from Nanyang, Shandong, to Mianyang, Sichuan, when she was a little over five. Her family came together there after her grandfather’s military service. She was eager to meet the grandfather she had never seen. Her clearest memories are changes: beds replaced heated sleeping platforms, and rice replaced wheat as the staple.",
-        "Her grandmother’s cooking kept familiar tastes close. At Lunar New Year, she steamed flower buns and observed family rituals. Today, the aunt still makes buns, dumplings and noodles by hand. Shandong remains part of her upbringing, although years among Sichuan friends, classmates and colleagues have made her feel local.",
-        "She expects to remain in Sichuan, returning to Shandong only for visits. She welcomes younger relatives keeping traditions, but does not insist. Whether they return to the ancestral home or travel further, she supports their choices and hopes they can see more of the world."
+        "Her grandfather had served in the army and was later sent south to work in Mianyang as a cadre; she links this to the years after the Korean War, although the exact dates are unconfirmed. When she was a little over five, she came with her grandmother, father and other relatives so the family could live together. She had never met her grandfather and was eager to see what he looked like. Relatives stayed behind to look after the older generation, the house and the land.",
+        "Her memories of the move are small and physical: beds instead of the heated kang, rice instead of wheat. The damp winters were hardest. The change in food felt smaller, because her grandmother kept cooking as she had in Shandong. Every Lunar New Year, her grandmother steamed piles of huamo, Shandong flower buns, and the family kept simple rituals.",
+        "Belonging came through play. Her residential compound was full of children, and playing together brought her into the group. She learned Sichuan dialect from friends, classmates and colleagues without ever studying it, while speaking Shandong dialect with her grandparents at home. She says she is from Sichuan; if asked about her ancestral home, she says Nanyang, Shandong.",
+        "She still makes filled buns, plain buns, dumplings and hand-rolled noodles. She would tell younger relatives about her grandfather’s generation of cadres sent south, which she sees as honourable, so they can learn from those people’s good qualities. She would like the traditions to continue, but does not insist, and supports younger relatives whether they return to Shandong or go further and see more of the world."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:00.000"
+          },
+          {
+            "session_id": 1,
+            "t": "00:01:39.100"
+          },
+          {
+            "session_id": 1,
+            "t": "00:03:35.675"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:01:39.100"
+          },
+          {
+            "session_id": 1,
+            "t": "00:09:32.325"
+          },
+          {
+            "session_id": 1,
+            "t": "00:09:57.525"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:13:27.900"
+          },
+          {
+            "session_id": 1,
+            "t": "00:12:43.625"
+          },
+          {
+            "session_id": 1,
+            "t": "00:04:49.225"
+          },
+          {
+            "session_id": 1,
+            "t": "00:07:42.775"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:14:13.300"
+          },
+          {
+            "session_id": 1,
+            "t": "00:09:57.525"
+          },
+          {
+            "session_id": 1,
+            "t": "00:06:04.750"
+          },
+          {
+            "session_id": 1,
+            "t": "00:06:53.900"
+          }
+        ]
+      ],
+      "themes": [
+        "food",
+        "two-homes"
       ],
       "quotes": [
         {
@@ -3438,10 +3961,107 @@ const readingEditions = {
     "slug": "yuhan-aunt-yunnan",
     "story": {
       "title": "A Taste of Yunnan",
+      "summary": "Another of YUHAN LI’s aunts left Chuxiong, Yunnan, at eighteen for university, and found her way through Chengdu, Macau and Kunming to a settled life in Macau.",
       "paragraphs": [
-        "YUHAN LI’s aunt grew up in Chuxiong, Yunnan, before leaving at eighteen for university in Chengdu. After five years there, she pursued postgraduate studies in Macau. Her journey also included several years working in Kunming before returning to Macau, where opportunities, pay and quality of life encouraged her to stay.",
-        "Her parents and many relatives remain in Chuxiong. Calls, holiday visits and time together in Macau keep them close, although distance reduces daily contact. She misses family New Year gatherings, where elders take the central seats. At home in Macau, seasonings brought from Yunnan help familiar flavours cross the distance.",
-        "She calls Chuxiong her roots and Macau the place where she has settled. Her child grew up in Macau, and she accepts that dialect and customs may change. Kindness, respect and family affection matter most. Looking ahead, she imagines retirement divided between Macau and Yunnan, and supports her child’s choices."
+        "Chuxiong, a Yi autonomous prefecture where many ethnic communities live side by side, is where she spent a happy childhood until she was eighteen. She studied in Chengdu for five years, then came to Macau for master’s and doctoral studies. She meant to return to the mainland and worked in Kunming for a few years, but found it hard to readjust. Macau’s opportunities and pay, its rapid development and the warmth of its people towards newcomers brought her back.",
+        "The adjustment was real. Chuxiong, as she remembers it, is about twenty-three degrees all year, while Macau is hot and humid. She misheard Cantonese numbers. Lunar New Year in Macau felt quiet, with only three days off, while Christmas and the anniversary of Macau’s return filled the city with celebration. Her relatives were reluctant to see her go, but supported her, believing that more relatives going out would widen the family’s opportunities.",
+        "Her parents and many relatives still live in Chuxiong, in the original family house. She calls, returns every holiday and invites her parents to stay. Living apart has brought disagreements: about money, because Macau prices seem extreme at home, and about the pickled vegetables, cured ham and preserved foods her relatives have eaten for generations. Still, she brings Yunnan spices back to Macau to give her cooking a familiar flavour.",
+        "What she treasures most is the New Year table, where elders take the principal seats and the family offers them greetings. Her child grew up in Macau and resists the dialect; she does not insist, as long as they can talk. She wants her child to keep a kind heart, respect elders, care for children and know where they came from. Chuxiong is her roots and Macau her life today; one day she may divide her time between them."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:00.000"
+          },
+          {
+            "session_id": 1,
+            "t": "00:02:08.450"
+          },
+          {
+            "session_id": 1,
+            "t": "00:07:40.800"
+          },
+          {
+            "session_id": 1,
+            "t": "00:00:27.725"
+          },
+          {
+            "session_id": 1,
+            "t": "00:01:41.550"
+          },
+          {
+            "session_id": 1,
+            "t": "00:12:33.875"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:10:05.825"
+          },
+          {
+            "session_id": 1,
+            "t": "00:14:43.700"
+          },
+          {
+            "session_id": 1,
+            "t": "00:13:17.875"
+          },
+          {
+            "session_id": 1,
+            "t": "00:00:27.725"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:27.725"
+          },
+          {
+            "session_id": 1,
+            "t": "00:02:08.450"
+          },
+          {
+            "session_id": 1,
+            "t": "00:03:02.650"
+          },
+          {
+            "session_id": 1,
+            "t": "00:04:18.350"
+          },
+          {
+            "session_id": 1,
+            "t": "00:14:15.250"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:09:18.650"
+          },
+          {
+            "session_id": 1,
+            "t": "00:05:07.200"
+          },
+          {
+            "session_id": 1,
+            "t": "00:06:00.575"
+          },
+          {
+            "session_id": 1,
+            "t": "00:10:31.300"
+          },
+          {
+            "session_id": 1,
+            "t": "00:12:33.875"
+          }
+        ]
+      ],
+      "themes": [
+        "better-life",
+        "two-homes",
+        "food"
       ],
       "quotes": [
         {
@@ -3824,10 +4444,87 @@ const readingEditions = {
     "slug": "yhsam-father",
     "story": {
       "title": "A Place to Return To",
+      "summary": "HOU SAM YEUNG’s father grew up the youngest of five in Macau, worked for years on the mainland, and chose Macau over Canada because his family was there.",
       "paragraphs": [
-        "HOU SAM YEUNG’s father grew up in Macau, the youngest of five children. His parents worked hard; his siblings cared for him. As the children grew up and began working, they supported the household. Even after they lived apart, they continued to gather for festivals and meals.",
-        "After secondary school, he spent years working on the mainland before returning to Macau. He recalls long workdays and wishing for more time together as his children grew up. As a father, he reconsidered his approach to discipline and tried to listen to his children and spend more time with them.",
-        "He still keeps his mother’s habit of burning incense at home. He once considered settling in Canada, but returned to Macau, where his family and work gave him a sense of belonging. He hopes his children will choose their own paths, explore the world and still come home to share a meal."
+        "His mother worked long factory shifts, and as his older siblings started work they gave their wages to her and looked after him. The family moved from a poor neighbourhood into a crowded concrete building in central Macau. When money was short, his siblings carried or made firecrackers; he was the lucky one who did not have to. One sister, who did well at school, spent hours helping the younger ones learn. Another found him a job on a construction site, where he met his wife.",
+        "After secondary school he worked on the mainland for fifteen or sixteen years and seldom got home. Back in Macau, he would work twelve hours or more to finish a job. He once believed in corporal punishment, as his parents had. His wife helped him see that it made their three sons afraid and pushed them away, so he began to listen to them and spend more time together. He says he still does not always manage it, but he is trying.",
+        "When Hong Kong returned to China, he worried about Macau’s future. A sister and friends had emigrated to Canada, and he was granted residence there. He found a pleasant country and kind people, but no sense of belonging, so he came back. The deaths of an older sister and then his mother affected him deeply and made him want to do better. He still burns incense at home, as his mother did.",
+        "Meals together have held the family together. Even after the siblings married and scattered, they gathered with their parents at festivals, and since his mother’s death they still meet for his father’s birthday, Father’s Day and New Year. Home is where he recovers after a hard day. He does not expect his sons to stay in Macau or to marry on anyone’s timetable. He hopes they go out and see the world, and still come home to eat with their parents."
+      ],
+      "paragraph_sources": [
+        [
+          {
+            "session_id": 1,
+            "t": "00:00:00.000"
+          },
+          {
+            "session_id": 1,
+            "t": "00:01:14.925"
+          },
+          {
+            "session_id": 1,
+            "t": "00:02:23.050"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:06:09.525"
+          },
+          {
+            "session_id": 1,
+            "t": "00:04:52.900"
+          },
+          {
+            "session_id": 1,
+            "t": "00:07:28.950"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:18:46.500"
+          },
+          {
+            "session_id": 1,
+            "t": "00:19:56.825"
+          },
+          {
+            "session_id": 1,
+            "t": "00:21:11.600"
+          },
+          {
+            "session_id": 1,
+            "t": "00:03:43.975"
+          },
+          {
+            "session_id": 1,
+            "t": "00:08:39.650"
+          }
+        ],
+        [
+          {
+            "session_id": 1,
+            "t": "00:12:58.925"
+          },
+          {
+            "session_id": 1,
+            "t": "00:14:15.650"
+          },
+          {
+            "session_id": 1,
+            "t": "00:15:30.350"
+          },
+          {
+            "session_id": 1,
+            "t": "00:16:20.750"
+          }
+        ]
+      ],
+      "themes": [
+        "apart",
+        "food",
+        "two-homes"
       ],
       "quotes": [
         {
@@ -4294,5 +4991,35 @@ const readingEditions = {
       ]
     }
   }
+};
+const collectionThemes = {
+  "lead": "Most of the nine people in these interviews left home for work, school or family, between the 1960s and today; two grew up in Macau and watched it change around them. They moved in different directions, but describe the same things carrying them through: letters and phone calls, food cooked the way it was at home, and meals with family. Few expect their grandchildren to speak their dialect. What they hope to pass on instead is honesty, effort and respect for elders, and nearly all of them say the next generation should be free to go wherever life leads, as long as they remember where they came from.",
+  "themes": [
+    {
+      "id": "better-life",
+      "name": "Moving for a better life",
+      "text": "A factory job at sixteen, a university place, a workshop in a bigger town, a doctorate in Macau: most narrators left home for work or education."
+    },
+    {
+      "id": "apart",
+      "name": "Families apart",
+      "text": "Moving often meant separation: a boy raised by his grandparents, a teenager alone at school in a new city, a father working away for fifteen years."
+    },
+    {
+      "id": "food",
+      "name": "Food and meals together",
+      "text": "Shandong flower buns, Yunnan spices, Hubei meatballs and weekly tea keep home close, and shared meals still hold families together."
+    },
+    {
+      "id": "two-homes",
+      "name": "A hometown and a home",
+      "text": "Many now give two answers to “Where are you from?”: the place where their roots are and the place where their life is."
+    },
+    {
+      "id": "values",
+      "name": "Dialects fade, values stay",
+      "text": "Few expect the dialect to survive another generation. What they want to hand on is honesty, hard work and respect for elders."
+    }
+  ]
 };
 interviews.forEach(item => { if (readingEditions[item.slug]) item.readingEdition = readingEditions[item.slug]; });

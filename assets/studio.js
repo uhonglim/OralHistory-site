@@ -140,6 +140,34 @@ function appendQuotes(parent, quotes, item) {
   parent.append(collection);
 }
 
+// Collection themes are optional so the player still runs without reading-editions.js.
+function themeList() {
+  return typeof collectionThemes === 'undefined' ? [] : collectionThemes.themes || [];
+}
+
+function openTheme(id) {
+  navigate({ view: 'about' });
+  document.getElementById('theme-' + id)?.scrollIntoView?.({ block: 'start' });
+}
+
+function appendStoryThemes(parent, ids) {
+  const themes = themeList().filter(theme => (ids || []).includes(theme.id));
+  if (!themes.length) return;
+  const line = node('p', undefined, 'story-themes');
+  line.append(node('span', 'Themes', 'story-themes-label'));
+  themes.forEach(theme => {
+    const link = node('a', theme.name, 'story-theme');
+    link.href = 'listen.html?view=about#theme-' + theme.id;
+    link.onclick = event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      openTheme(theme.id);
+    };
+    line.append(link);
+  });
+  parent.append(line);
+}
+
 function reading(item) {
   if (renderedInterview === item) return;
   renderedInterview = item;
@@ -152,7 +180,9 @@ function reading(item) {
   content.replaceChildren();
   if (story?.title || source.subtitle || item.name) content.append(node('h2', story?.title || source.subtitle || item.name, 'story-title'));
   if (story) {
+    if (story.summary) content.append(node('p', story.summary, 'story-summary'));
     paragraphs(content, story.paragraphs || []);
+    appendStoryThemes(content, story.themes);
   } else {
     if (source.bio?.length) paragraphs(content, source.bio);
     else if (item.description) paragraphs(content, item.description);
@@ -267,7 +297,34 @@ function selectReader(mode, focus = false) {
   if (focus) $(mode + '-tab').focus();
 }
 
+function aboutThemes() {
+  const lead = $('about-lead');
+  const list = $('about-themes');
+  list.replaceChildren();
+  lead.textContent = typeof collectionThemes === 'undefined' ? '' : collectionThemes.lead || '';
+  themeList().forEach(theme => {
+    const section = node('section', undefined, 'about-theme');
+    section.id = 'theme-' + theme.id;
+    section.append(node('h3', theme.name), node('p', theme.text));
+    const links = node('p', undefined, 'about-theme-interviews');
+    collection.forEach((item, index) => {
+      if (!(item.readingEdition?.story?.themes || []).includes(theme.id)) return;
+      const link = node('a', item.readingEdition.story.title || item.name);
+      link.href = 'listen.html?interview=' + encodeURIComponent(item.slug);
+      link.onclick = event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        navigate({ index, view: 'listen' });
+      };
+      links.append(link);
+    });
+    section.append(links);
+    list.append(section);
+  });
+}
+
 function about() {
+  aboutThemes();
   const parent = $('about-credits');
   parent.replaceChildren();
   if (typeof contributors === 'undefined') return;
