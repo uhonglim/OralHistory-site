@@ -76,8 +76,6 @@ body.studio-page {
   flex-direction: column;
   padding: 28px clamp(24px, 3vw, 40px) 28px;
   background: #ffffff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-panel);
 }
 
 .session-heading h1 {
@@ -279,8 +277,7 @@ input:disabled {
   display: flex;
   flex-direction: column;
   background: #ffffff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-panel);
+  border-left: 1px solid var(--line);
   overflow: hidden;
 }
 
@@ -391,9 +388,7 @@ input:disabled {
 }
 
 .story-content > p.story-summary {
-  margin-bottom: 26px;
-  padding-bottom: 22px;
-  border-bottom: 1px solid var(--line);
+  margin-bottom: 28px;
   color: var(--ink);
   font-family: var(--serif);
   font-size: 19px;
@@ -994,5 +989,13 @@ input:disabled {
   .reader-tabs button::after,
   .chapter-time {
     transition: none;
+  }
+}
+
+/* One layer: the two columns sit on the page, split by a single hairline. */
+@media (max-width: 900px) {
+  .reading-side {
+    border-left: 0;
+    border-top: 1px solid var(--line);
   }
 }
